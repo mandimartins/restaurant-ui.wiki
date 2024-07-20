@@ -1,5 +1,9 @@
 # [restaurant-ui] Design Document
 
+## Icons
+
+[Material Symbols & Icons](https://fonts.google.com/icons)
+
 ## CSS framework
 [Materialize](https://materializecss.com/)
 
