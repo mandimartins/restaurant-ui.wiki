@@ -14,7 +14,7 @@
 ### Error message component
 This component expects a list of ErrorMessage
 
-```
+```typescript
 class ErrorMessage{
   public readonly Title: string;
   public readonly Content:string;
