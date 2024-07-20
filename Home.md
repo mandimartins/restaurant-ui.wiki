@@ -27,3 +27,8 @@ class ErrorMessage{
 ```
 
 ![Error message component style](https://github.com/mandimartins/restaurant-ui-wiki/blob/main/img/error-bar-component.png)
+
+## Admin panel
+
+![Admin panel of restauran-ui project](https://github.com/mandimartins/restaurant-ui-wiki/blob/main/img/admin-panel.png)
+
